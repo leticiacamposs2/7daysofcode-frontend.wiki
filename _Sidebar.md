@@ -13,8 +13,8 @@
 - ...
 
 ## 📊 relatórios e métricas
-- [Resumo Mensal](Resumo-Mensal)
-- [Implantações com Rollback](Implantacoes-com-Rollback)
+- [Resumo Mensal](./📊-resumo-mensal)
+- [Implantações com Rollback](./🛠%EF%B8%8F-implantações-com-rollback)
 - [Indicadores de Sucesso](Indicadores-de-Sucesso)
 
 ## 🛠️ tutoriais e suporte
