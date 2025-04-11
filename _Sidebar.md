@@ -6,10 +6,10 @@
 - [Visão geral das implantações](Home#objetivo)
 
 ## 🗓️ meses - histórico de implantações
-- [Janeiro 2025](Janeiro-2025)
-- [Fevereiro 2025](Fevereiro-2025)
-- [Março 2025](Março-2025)
-- [Abril 2025](Abril-2025)
+- [Janeiro 2025](./📅-implantações-‐-janeiro-2025)
+- [Fevereiro 2025](./📅-implantações-‐-fevereiro-2025)
+- [Março 2025](./📅-implantações-‐-março-2025)
+- [Abril 2025](./📅-implantações-‐-abril-2025)
 - ...
 
 ## 📊 relatórios e métricas
