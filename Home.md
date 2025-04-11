@@ -16,9 +16,7 @@ Esta Wiki tem como objetivo organizar e acompanhar as implantações do projeto,
 6. **Rollback**: Informe "Sim" ou "Não" conforme o resultado da implantação.
 7. **Observações**: Adicione informações relevantes, como impacto ou melhorias observadas.
 
-## Meses disponíveis
-
-Ano 2025
+## Ano 2025
 
 - [Janeiro](#link-para-janeiro)
 - [Fevereiro](#link-para-fevereiro)
