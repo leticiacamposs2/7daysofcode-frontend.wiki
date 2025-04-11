@@ -2,7 +2,6 @@
 
 ## Tabela de Acompanhamento
 
-## Tabela de Acompanhamento
 | **Data**       | **Responsável**  | **Número da GMUD** | **Descrição Resumida**        | **Ambiente**  | **Status**        | **Rollback (Sim/Não)** | **Observações**          |
 |-----------------|------------------|---------------------|--------------------------------|---------------|-------------------|------------------------|--------------------------|
 | 12/01/2025     | Leticia Campos   | GMUD-1234           | Correção de bug no login       | Produção      | Sucesso           | Não                    | Melhorou o acesso.       |
@@ -17,7 +16,6 @@
 
 ## Tabela de Acompanhamento
 
-## Tabela de Acompanhamento
 | **Data**       | **Responsável**  | **Número da GMUD** | **Descrição Resumida**        | **Ambiente**  | **Status**        | **Rollback (Sim/Não)** | **Observações**          |
 |-----------------|------------------|---------------------|--------------------------------|---------------|-------------------|------------------------|--------------------------|
 | 12/02/2025     | Leticia Campos   | GMUD-1234           | Correção de bug no login       | Produção      | Sucesso           | Não                    | Melhorou o acesso.       |
