@@ -2,7 +2,7 @@
 
 ## ⚡ página inicial
 - [Sobre o acompanhamento](Home)
-- [Como preencher as tabelas](Home#como-preencher-as-tabelas)
+- [Como preencher as tabelas](Home#%EF%B8%8F-como-preencher-as-tabelas-de-acompanhamento)
 - [Visão geral das implantações](Home#objetivo)
 
 ## 🗓️ meses - histórico de implantações
