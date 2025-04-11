@@ -18,6 +18,6 @@
 - [Indicadores de Sucesso](./📈-indicadores-de-sucesso)
 
 ## 🛠️ tutoriais e suporte
-- [Como criar um Pull Request](Como-criar-um-Pull-Request)
+- [Como criar um Pull Request](./🛠%EF%B8%8F-como-criar-um-pull-request)
 - [Checklist de Pré-Implantação](Checklist-de-Pre-Implantacao)
 - [Boas práticas de rollback](Boas-praticas-de-Rollback)
