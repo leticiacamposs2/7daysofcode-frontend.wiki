@@ -8,13 +8,15 @@ Esta Wiki tem como objetivo organizar e acompanhar as implantações do projeto,
 < foto do calendario completo e o link do sharepoint >
 
 ## Como preencher as tabelas de acompanhamento
-1. **Data**: Informe a data da implantação.
-2. **Versão**: Indique a versão do software implantada (ex.: 1.2.0).
-3. **Descrição**: Insira um resumo sobre o que foi alterado ou adicionado.
-4. **Ambiente**: Informe o ambiente da implantação (ex.: Teste, Produção).
-5. **Status**: Preencha com "Sucesso" ou "Falha".
-6. **Rollback**: Informe "Sim" ou "Não" conforme o resultado da implantação.
-7. **Observações**: Adicione informações relevantes, como impacto ou melhorias observadas.
+## Como preencher as tabelas de acompanhamento
+1. **Data**: Informe o dia da implantação.
+2. **Responsável**: Registre quem foi responsável pela implantação.
+3. **Número da GMUD**: Insira o número correspondente à GMUD (Gestão de Mudanças).
+4. **Descrição Resumida**: Adicione um resumo breve sobre o que foi implantado (ex.: "Correção do bug X").
+5. **Ambiente**: Indique o ambiente de implantação (Desenvolvimento, Teste, Produção).
+6. **Status**: Informe se a implantação foi concluída com sucesso ou falhou.
+7. **Rollback**: Indique "Sim" se houve rollback, ou "Não" caso contrário.
+8. **Observações**: Adicione qualquer detalhe relevante, como impacto da mudança ou considerações importantes.
 
 ## Ano 2025
 
