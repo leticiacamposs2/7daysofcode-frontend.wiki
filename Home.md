@@ -3,6 +3,10 @@
 ## Objetivo
 Esta Wiki tem como objetivo organizar e acompanhar as implantações do projeto, promovendo transparência e eficiência. Aqui você encontrará o histórico completo de implantações, próximas ações planejadas e detalhes dos resultados.
 
+## Calendário oficial de implantações
+
+< foto do calendario completo e o link do sharepoint >
+
 ## Como preencher as tabelas de acompanhamento
 1. **Data**: Informe a data da implantação.
 2. **Versão**: Indique a versão do software implantada (ex.: 1.2.0).
