@@ -1,5 +1,3 @@
-# Acompanhamento e Organização de Implantações
-
 ## Objetivo
 Esta Wiki tem como objetivo organizar e acompanhar as implantações do projeto, promovendo transparência e eficiência. Aqui você encontrará o histórico completo de implantações, próximas ações planejadas e detalhes dos resultados.
 
