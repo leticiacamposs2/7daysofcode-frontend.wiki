@@ -33,18 +33,18 @@ Siga estas instruções para registrar corretamente as informações sobre as im
 ## 📖 Ano 2025 - Histórico de Implantações
 Clique no link do mês para acessar os detalhes completos das implantações realizadas:
 
-- [📅 Janeiro 2025](./📅-Implantações-‐-Janeiro-2025)
-- [Fevereiro 2025](#link-para-fevereiro)
-- [Março 2025](#link-para-março)
-- [Abril 2025](#link-para-abril)
-- [Maio 2025](#link-para-maio)
-- [Junho 2025](#link-para-junho)
-- [Julho 2025](#link-para-julho)
-- [Agosto 2025](#link-para-agosto)
-- [Setembro 2025](#link-para-setembro)
-- [Outubro 2025](#link-para-outubro)
-- [Novembro 2025](#link-para-novembro)
-- [Dezembro 2025](#link-para-dezembro)
+- [📅 Janeiro 2025](./📅-implantações-‐-janeiro-2025)
+- [📅 Fevereiro 2025](./📅-implantações-‐-fevereiro-2025)
+- [📅 Março 2025](./📅-implantações-‐-março-2025)
+- [📅 Abril 2025](./📅-implantações-‐-abril-2025)
+- [📅 Maio 2025](./📅-implantações-‐-maio-2025)
+- [📅 Junho 2025](./📅-implantações-‐-junho-2025)
+- [📅 Julho 2025](./📅-implantações-‐-julho-2025)
+- [📅 Agosto 2025](./📅-implantações-‐-agosto-2025)
+- [📅 Setembro 2025](./📅-implantações-‐-setembro-2025)
+- [📅 Outubro 2025](./📅-implantações-‐-outubro-2025)
+- [📅 Novembro 2025](./📅-implantações-‐-novembro-2025)
+- [📅 Dezembro 2025](./📅-implantações-‐-dezembro-2025)
 
 ---
 
