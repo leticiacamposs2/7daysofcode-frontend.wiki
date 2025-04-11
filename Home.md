@@ -33,7 +33,7 @@ Siga estas instruções para registrar corretamente as informações sobre as im
 ## 📖 Ano 2025 - Histórico de Implantações
 Clique no link do mês para acessar os detalhes completos das implantações realizadas:
 
-- [Janeiro 2025](#link-para-janeiro)
+- [📅 Janeiro 2025](./📅-Implantações-‐-Janeiro-2025)
 - [Fevereiro 2025](#link-para-fevereiro)
 - [Março 2025](#link-para-março)
 - [Abril 2025](#link-para-abril)
