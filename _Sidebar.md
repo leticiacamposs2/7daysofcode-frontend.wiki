@@ -15,7 +15,7 @@
 ## 📊 relatórios e métricas
 - [Resumo Mensal](./📊-resumo-mensal)
 - [Implantações com Rollback](./🛠%EF%B8%8F-implantações-com-rollback)
-- [Indicadores de Sucesso](Indicadores-de-Sucesso)
+- [Indicadores de Sucesso](./📈-indicadores-de-sucesso)
 
 ## 🛠️ tutoriais e suporte
 - [Como criar um Pull Request](Como-criar-um-Pull-Request)
