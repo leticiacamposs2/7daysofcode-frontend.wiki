@@ -1,4 +1,4 @@
-# Sidebar - Calendário de Implantações
+# Calendário de Implantações
 
 ## ⚡ Página Inicial
 - [Sobre o acompanhamento](Home)
