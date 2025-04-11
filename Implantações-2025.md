@@ -10,8 +10,6 @@
 
 ---
 
----
-
 # Fevereiro 2025
 
 ## Tabela de Acompanhamento
